@@ -1,38 +1,168 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-*{box-sizing:border-box}body{margin:0;padding:30px clamp(20px,4vw,54px);font-family:Arial,sans-serif;
-color:#294451;background:#fff;line-height:1.7;font-size:15px}
-.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#77978a;font-weight:700}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.2;color:#1c4054;margin:8px 0 15px}
-h3{font-size:18px;color:#2d665d;margin:26px 0 10px}
-p{margin:0 0 14px}.lead{font-size:17px;color:#58717a;max-width:760px}
-.card{background:#f4f8f5;border:1px solid #e4eee8;border-radius:16px;padding:19px 21px;margin:18px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px;margin:20px 0}
-.tile{padding:18px;border:1px solid #e3ece7;border-radius:14px;background:#fff}
-.tile b{display:block;color:#2b5d58;margin-bottom:5px}
-ul,ol{padding-left:22px}li{margin:7px 0}
-a{color:#2c7169}table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}
-th,td{border:1px solid #dce8e2;padding:11px;text-align:left}
-th{background:#eaf3ee;color:#28534e}
-.small{font-size:12px;color:#82948e}
-.pill{display:inline-block;background:#e7f2eb;color:#477468;border-radius:30px;padding:5px 11px;font-size:12px;margin:3px}
-</style><title>О себе</title>
-<style>
-.portrait{float:left;width:150px;height:180px;object-fit:cover;border-radius:15px;margin:4px 22px 12px 0;border:4px solid #edf4ef}
-.clear{clear:both}
-</style></head>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            padding: 30px clamp(20px, 4vw, 54px);
+            font-family: Arial, sans-serif;
+            color: #294451;
+            background: #fff;
+            line-height: 1.7;
+            font-size: 15px
+        }
+
+        .kicker {
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #77978a;
+            font-weight: 700
+        }
+
+        h2 {
+            font-size: clamp(24px, 3vw, 32px);
+            line-height: 1.2;
+            color: #1c4054;
+            margin: 8px 0 15px
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #2d665d;
+            margin: 26px 0 10px
+        }
+
+        p {
+            margin: 0 0 14px
+        }
+
+        .lead {
+            font-size: 17px;
+            color: #58717a;
+            max-width: 760px
+        }
+
+        .card {
+            background: #f4f8f5;
+            border: 1px solid #e4eee8;
+            border-radius: 16px;
+            padding: 19px 21px;
+            margin: 18px 0
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 13px;
+            margin: 20px 0
+        }
+
+        .tile {
+            padding: 18px;
+            border: 1px solid #e3ece7;
+            border-radius: 14px;
+            background: #fff
+        }
+
+        .tile b {
+            display: block;
+            color: #2b5d58;
+            margin-bottom: 5px
+        }
+
+        ul,
+        ol {
+            padding-left: 22px
+        }
+
+        li {
+            margin: 7px 0
+        }
+
+        a {
+            color: #2c7169
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px
+        }
+
+        th,
+        td {
+            border: 1px solid #dce8e2;
+            padding: 11px;
+            text-align: left
+        }
+
+        th {
+            background: #eaf3ee;
+            color: #28534e
+        }
+
+        .small {
+            font-size: 12px;
+            color: #82948e
+        }
+
+        .pill {
+            display: inline-block;
+            background: #e7f2eb;
+            color: #477468;
+            border-radius: 30px;
+            padding: 5px 11px;
+            font-size: 12px;
+            margin: 3px
+        }
+    </style>
+    <title>О себе</title>
+    <style>
+        .portrait {
+            float: left;
+            width: 150px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 4px 22px 12px 0;
+            border: 4px solid #edf4ef
+        }
+
+        .clear {
+            clear: both
+        }
+    </style>
+</head>
+
 <body>
-<span class="kicker">Немного обо мне</span><h2>О себе</h2>
-<img class="portrait" src="images/portrait.svg" alt="Иллюстрация для страницы будущего учителя">
-<p class="lead">Меня зовут Алина. Я обучаюсь на выпускном курсе педагогического направления и готовлюсь к профессиональной деятельности в сфере начального образования.</p>
-<p>Мне близка идея школы, в которой каждый ребёнок чувствует себя уверенно, не боится задавать вопросы и может проявить свои способности. Для меня важно создавать доброжелательную атмосферу, поддерживать инициативу детей и помогать им учиться взаимодействовать друг с другом.</p>
-<p>Особый интерес вызывает организация командной деятельности младших школьников. В своей учебной работе я рассматриваю игровые и совместные задания как средство формирования дружелюбия, взаимопомощи и ответственности.</p>
-<div class="clear"></div>
-<h3>Мои профессиональные интересы</h3>
-<span class="pill">Начальное образование</span><span class="pill">Командное взаимодействие</span>
-<span class="pill">Игровые технологии</span><span class="pill">Творческие задания</span>
-<span class="pill">Цифровые инструменты</span>
-<div class="card"><b>Моё педагогическое кредо</b><p>Учить — значит не только передавать знания, но и помогать ребёнку поверить в собственные силы.</p></div>
-</body></html>
+    <span class="kicker">Немного обо мне</span>
+    <h2>О себе</h2>
+    <img class="portrait" src="images/me.jpg" alt="Фотография Алины">
+    <p class="lead">Меня зовут Алина. Я обучаюсь на выпускном курсе педагогического направления и готовлюсь к
+        профессиональной деятельности в сфере начального образования.</p>
+    <p>Мне близка идея школы, в которой каждый ребёнок чувствует себя уверенно, не боится задавать вопросы и может
+        проявить свои способности. Для меня важно создавать доброжелательную атмосферу, поддерживать инициативу детей и
+        помогать им учиться взаимодействовать друг с другом.</p>
+    <p>Особый интерес вызывает организация командной деятельности младших школьников. В своей учебной работе я
+        рассматриваю игровые и совместные задания как средство формирования дружелюбия, взаимопомощи и ответственности.
+    </p>
+    <div class="clear"></div>
+    <h3>Мои профессиональные интересы</h3>
+    <span class="pill">Начальное образование</span><span class="pill">Командное взаимодействие</span>
+    <span class="pill">Игровые технологии</span><span class="pill">Творческие задания</span>
+    <span class="pill">Цифровые инструменты</span>
+    <div class="card"><b>Моё педагогическое кредо</b>
+        <p>Учить — значит не только передавать знания, но и помогать ребёнку поверить в собственные силы.</p>
+    </div>
+</body>
+
+</html>
