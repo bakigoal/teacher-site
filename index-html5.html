@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Педагогическое пространство — HTML5</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:Arial,sans-serif}
+.layout{height:100vh;display:grid;grid-template-columns:245px 1fr;grid-template-rows:132px 1fr}
+#top{grid-column:1/3;width:100%;height:132px;border:0}
+#menu{grid-column:1;grid-row:2;width:100%;height:100%;border:0}
+#content{grid-column:2;grid-row:2;width:100%;height:100%;border:0}
+@media(max-width:650px){.layout{grid-template-columns:170px 1fr;grid-template-rows:115px 1fr}#top{height:115px}}
+</style>
+</head>
+<body><div class="layout">
+<iframe id="top" name="top" src="top.html" title="Шапка сайта"></iframe>
+<iframe id="menu" name="menu" src="menu.html" title="Навигация"></iframe>
+<iframe id="content" name="content" src="content.html" title="Содержимое сайта"></iframe>
+</div></body></html>

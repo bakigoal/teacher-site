@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7f1eb"/><stop offset="1" stop-color="#c9ded4"/></linearGradient></defs>
+<rect width="300" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="150" cy="126" r="66" fill="#efc7a8"/>
+<path d="M83 130 Q70 37 151 42 Q232 39 218 143 Q203 91 178 82 Q140 112 91 104Z" fill="#59483f"/>
+<path d="M64 340 Q67 218 150 214 Q233 218 237 340Z" fill="#47796e"/>
+<path d="M119 204 Q150 229 181 204 L190 236 Q150 270 110 236Z" fill="#e8b99a"/>
+<circle cx="126" cy="132" r="5" fill="#59483f"/><circle cx="174" cy="132" r="5" fill="#59483f"/>
+<path d="M132 165 Q150 177 168 165" fill="none" stroke="#a75e58" stroke-width="4" stroke-linecap="round"/>
+<path d="M99 117 Q124 103 140 116 M160 116 Q178 103 201 117" fill="none" stroke="#59483f" stroke-width="5" stroke-linecap="round"/>
+<text x="150" y="318" font-family="Arial,sans-serif" font-size="13" fill="#fff" text-anchor="middle" letter-spacing="2">ПЕДАГОГИКА</text>
+</svg>
